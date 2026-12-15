@@ -88,6 +88,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [1882-process-tasks-using-servers](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1929-concatenation-of-array](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2029-stone-game-ix](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/2029-stone-game-ix/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -539,6 +540,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [1260-shift-2d-grid](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1260-shift-2d-grid/) | Easy |
 | [1267-count-servers-that-communicate](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -816,6 +818,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [0637-average-of-levels-in-binary-tree](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -839,6 +842,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [0637-average-of-levels-in-binary-tree](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
