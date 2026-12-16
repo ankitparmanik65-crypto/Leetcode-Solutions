@@ -122,6 +122,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [3731-find-missing-elements](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3731-find-missing-elements/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
@@ -154,6 +155,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3693-climbing-stairs-ii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3693-climbing-stairs-ii/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
