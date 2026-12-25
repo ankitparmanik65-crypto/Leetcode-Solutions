@@ -191,6 +191,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [0504-base-7](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0504-base-7/) | Easy |
 | [0509-fibonacci-number](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0877-stone-game/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
@@ -451,6 +452,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [0287-find-the-duplicate-number](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0389-find-the-difference](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2351-first-letter-to-appear-twice](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
@@ -840,6 +842,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [0145-binary-tree-postorder-traversal](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
@@ -866,6 +869,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [0112-path-sum](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0112-path-sum/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1992-find-all-groups-of-farmland](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
