@@ -227,6 +227,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [3875-construct-uniform-parity-array-i](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -301,6 +302,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -321,6 +323,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [3498-reverse-degree-of-a-string](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
