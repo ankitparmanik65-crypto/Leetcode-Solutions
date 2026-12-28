@@ -135,6 +135,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [3934-smallest-unique-subarray](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -429,6 +430,7 @@ Collection of my LeetCode solutions in python . Tracking my daily DSA practice a
 | [3364-minimum-positive-sum-subarray](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ankitparmanik65-crypto/Leetcode-Solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
